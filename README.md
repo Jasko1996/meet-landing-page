@@ -1,0 +1,1 @@
+I finally did this small project, it took me two days, and it tought me a lot, a got a deeper understanding of media querie and breakpoints, it was a great experience.
